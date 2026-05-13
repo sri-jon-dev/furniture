@@ -1,0 +1,441 @@
+/*--------------- fontlinks part start --------------*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/*--------------- fontlinks part end --------------*/
+/*--------------- common css part start --------------*/
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+}
+h1,h2,h3,h4,h5,h6,p,ul,ol{
+    margin: 0;
+    padding: 0;
+}
+img{
+    width: 100%;
+    max-width: 100%;
+    vertical-align: middle;
+}
+:root{
+    --Montserrat: "Montserrat", sans-serif;
+    --textcolor: #333333;
+    --brandcolor: #054C73;
+}
+/*--------------- common css part end --------------*/
+/*--------------- navbar part start --------------*/
+.main_nav img{
+    width: 167px;
+}
+.main_nav ul li a{
+    font-size: 14px;
+    font-weight: 600;
+    font-family: var(--Montserrat);
+    color: var(--textcolor) !important;
+    padding: 0 !important;
+    position: relative;
+}
+.main_nav{
+    padding-top: 43px;
+    padding-bottom: 38px;
+}
+.main_nav ul{
+    gap: 73px;
+}
+.main_nav ul li a::after{
+    content: '';
+    width: 100%;
+    height: 2px;
+    background: var(--brandcolor);
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    transition: all linear .2s;
+    transform: scale(0);
+}
+.main_nav ul li a:hover::after{
+    transform: scale(1);
+}
+/*--------------- navbar part end --------------*/
+/*--------------- banner part start --------------*/
+#banner{
+    background: url(../images/banner.png);
+    padding-top: 152px;
+    padding-bottom: 154px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.bannerbox{
+    width: 643px;
+    background: #DFE9F4;
+    border-radius: 10px;
+    padding: 40px 70px 38px 27px;
+    margin-left: auto;
+}
+.bannerbox h2{
+    font-size: 16px;
+    font-weight: 600;
+    font-family: var(--Montserrat);
+    color: var(--textcolor);
+    letter-spacing: 3px;
+}
+.bannerbox h1{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 421px;
+    font-size: 52px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    color: var(--brandcolor);
+    line-height: 65px;
+}
+.bannerbox p{
+    margin-bottom: 30px;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: var(--Montserrat);
+    color: var(--textcolor);
+    line-height: 39px;
+}
+.bannerbox a{
+    width: 229px;
+    height: 70px;
+    background: var(--brandcolor);
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffff;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/*--------------- banner part end --------------*/
+/*--------------- service part start --------------*/
+#service{
+    padding: 46px 49px;
+    background: #F2F5FF;
+}
+#service .container .row .col-lg-4{
+    display: flex;
+    gap: 27px;
+}
+.serviceimage1 img{
+    width: 84px;
+}
+.serviceimage2 img{
+    width: 60px;
+}
+.serviceimage3 img{
+    width: 55px;
+}
+.servicetext h2{
+    font-size: 24px;
+    font-weight: 600;
+    font-family: var(--Montserrat);
+    color: var(--textcolor);
+}
+.servicetext p{
+    margin-top: 6px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: var(--Montserrat);
+    color: var(--textcolor);
+}
+/*--------------- service part end --------------*/
+/*--------------- collection part start --------------*/
+#collection{
+    padding-top: 60px;
+    padding-bottom: 66px;
+}
+#collection .container .row .col-lg-12{
+    text-align: center;
+}
+#collection .container .row .col-lg-12 h2{
+    margin-bottom: 13px;
+    font-size: 32px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    color: var(--textcolor);
+}
+#collection .container .row .col-lg-12 p{
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--Montserrat);
+    color: #666666;
+}
+.collection_row{
+    display: flex;
+    justify-content: center;
+    gap: 42px;
+}
+.collection_row img{
+    width: 355px; 
+}
+.collection_img1{
+    margin-top: 98px;
+}
+.collection_img2{
+    margin-top: 19px;
+}
+/*--------------- collection part end --------------*/
+/*--------------- yourspace part start --------------*/
+#yourspace{
+    height: 874px;
+    padding-top: 55px;
+    padding-bottom: 65px;
+    background: #F2F5FF;
+}
+#yourspace .container .row{
+    align-items: center; 
+}
+#yourspace .container .row .col-lg-6 h2{
+    font-size: 32px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    color: #000;
+}
+#yourspace .container .row .col-lg-6 p{
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--Montserrat);
+    line-height: 39px;
+}
+#yourspace .container .row .col-lg-6 a{
+    width: 228px;
+    height: 68px;
+    background: var(--brandcolor);
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffff;
+}
+#yourspace .container .row .col-lg-6 img{
+    width: 568px;
+}
+/*--------------- yourspace part end --------------*/
+/*--------------- range part start --------------*/
+#range{
+    padding-top: 55px;
+    padding-bottom: 121px;
+}
+#range .container .row .col-lg-12{
+    text-align: center;
+}
+#range .container .row .col-lg-12 h2{
+    margin-bottom: 20px;
+    font-size: 32px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    color: var(--textcolor);
+}
+#range .container .row .col-lg-12 p{
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--Montserrat);
+    color: #666666;
+}
+.range_row{
+    display: flex;
+    justify-content: space-between;
+}
+.range_row .range_card{
+    margin-top: 50px;
+}
+.range_row .range_card img{
+    width: 381px;
+}
+.range_card h2{
+    margin-top: 30px;
+    font-size: 24px;
+    font-weight: 600;
+    font-family: var(--Montserrat);
+    color: var(--textcolor);
+    text-align: center;
+}
+/*--------------- range part end --------------*/
+/*--------------- Process part start --------------*/
+#process{
+    padding-bottom: 198px;
+}
+#process .container .row .col-lg-12{
+    text-align: center;
+}
+#process .container .row .col-lg-12 h2{
+    font-size: 32px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    color: var(--textcolor);
+}
+#process .container .row .col-lg-12 p{
+    margin-top: 20px;
+    margin-bottom: 50px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--Montserrat);
+    color: #666666;
+}
+#process .container .row .col-lg-4 .process_img{
+    width: 381px;
+    position: relative;
+}
+#process .container .row .col-lg-4 .process_img img{
+    width: 381px;
+}
+.process_overlay a{
+    width: 90px;
+    height: 90px;
+    background: #111;
+    border-radius: 50px;
+    border: 15px solid white;
+    font-size: 24px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    color: #ffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+#process .container .row .col-lg-4 h2{
+    margin-top: 75px;
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    color: var(--textcolor);
+    text-align: center;
+}
+#process .container .row .col-lg-4 p{
+    font-size: 18px;
+    font-weight: 400;
+    font-family: var(--Montserrat);
+    color: #666666;
+    text-align: center;
+}
+/*--------------- Process part end --------------*/
+/*--------------- mail part start --------------*/
+#mail{
+    padding-top: 59px;
+    padding-bottom: 69px;
+    background: #F2F5FF;
+}
+#mail .container .row .col-lg-12{
+    text-align: center;
+}
+.mail_text h2{
+    font-size: 32px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    color: var(--textcolor);
+}
+.mail_text p{
+    margin: 0 auto;
+    margin-top: 10px;
+    margin-bottom: 45px;
+    width: 514px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--Montserrat);
+    color: #666666;
+    line-height: 39px;
+}
+.mail_text form{
+    width: 486px;
+    margin: 0 auto;
+}
+.mail_text input[type="email"] {
+    padding: 10px 12px;
+    border: 10px solid #ffff;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.mail_form{
+    max-width: 486px !important;
+    margin: 0 auto !important;
+}
+.mail_form .form-control{
+    padding-left: 21px;
+    height: 67px;
+    border: 2px solid #054C73;
+    border-right: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: var(--Montserrat);
+    color: #011C42;
+}
+.mail_form .form-control::placeholder{
+    margin-left: 50px;
+    opacity: 30%;
+}
+.mail_form .btn{
+    width: 153px;
+    height: 67px;
+    background: var(--brandcolor);
+    font-size: 16px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    border: 2px solid #011C42;
+    border-radius: 5px;
+}
+/*--------------- mail part end --------------*/
+/*--------------- footer part start --------------*/
+#footer{
+    padding-top: 49px;
+    padding-bottom: 89px;
+    background: #03344F;
+}
+#footer .container{
+    display: flex;
+    gap: 26px;
+}
+.beauty_care h2{
+    font-size: 24px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    color: #ffff;
+}
+.beauty_care p{
+    width: 397px;
+    margin-top: 34px;
+    margin-bottom: 21px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: var(--Montserrat);
+    color: #ffff;
+    line-height: 35px;
+}
+.instragram h2{
+    margin-bottom: 34px;
+    font-size: 24px;
+    font-weight: 700;
+    font-family: var(--Montserrat);
+    color: #ffff;
+}
+.instragram_img{
+    display: flex;
+    gap: 21px;
+}
+.instragram_img .ig_img img{
+    width: 175px;
+}
+/*--------------- footer part end --------------*/
